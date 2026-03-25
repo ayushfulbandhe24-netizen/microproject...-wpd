@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MovieFlix</title>
+<style>
+    body {
+        margin: 0;
+        font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        background-color: #111;
+        color: #fff;
+    }
+
+    header { 
+        background-color: rgba(0, 0, 0, 0.8); 
+        padding: 15px 30px; 
+        display: flex; 
+        justify-content: space-between; 
+        align-items: center; 
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+
+    header h1 { color: #e50914; margin: 0; }
+
+    nav a { color: #fff; margin: 0 10px; text-decoration: none; font-weight: bold; }
+
+    /* --- EDITED SECTION: Added a real movie-style background --- */
+    .banner { 
+        /* Replace the URL below with your actual movie poster/still */
+        background: linear-gradient(to bottom, rgba(0,0,0,0) 60%, #111), 
+                    url('https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?q=80&w=1200&h=600&auto=format&fit=crop') no-repeat center center/cover; 
+        height: 80vh; 
+        display: flex; 
+        align-items: flex-end; /* Moves text to the bottom-left */
+        padding: 60px; 
+    }
+
+    .banner h2 { 
+        font-size: 60px; 
+        text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+        margin-bottom: 20px;
+    }
+    /* --------------------------------------------------------- */
+
+    .section { padding: 40px 20px; }
+
+    .movies { display: flex; overflow-x: auto; gap: 15px; scrollbar-width: none; }
+    .movies::-webkit-scrollbar { display: none; }
+
+    .movie { min-width: 300px; transition: transform 0.3s; }
+    .movie:hover { transform: scale(1.05); }
+
+    .movie img { width: 80%; border-radius: 5px; padding:50px; }
+
+    .movie h3 { font-size: 16px; margin-top: 30px;padding:10px; }
+
+    .rating { color: gold; }
+
+    footer { text-align: center; padding: 30px; background: #000; border-top: 1px solid #333; } 
+</style>
+</head>
+<body>
+
+<header>
+    <h1>MovieFlix</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Movies</a>
+        <a href="#">Series</a>
+        <a href="#">My List</a>
+    </nav>
+</header>
+
+<div class="banner">
+    <h2>Interstellar: Special Edition</h2>
+</div>
+
+<div class="section">
+    <h2>Trending Now</h2>
+    <div class="movies">
+        <div class="movie">
+            <img src="E:\Ayush co2k -B\download.jpg">
+            <h3>Movie 1</h3>
+            <p class="rating">★★★★☆</p>
+        </div>
+        <div class="movie">
+            <img src="E:\Ayush co2k -B\images.jpg">
+            <h3>Movie 2</h3>
+            <p class="rating">★★★★★</p>
+        </div>
+        <div class="movie">
+            <img src="E:\Ayush co2k -B\images (1).jpg">
+            <h3>Movie 3</h3>
+            <p class="rating">★★★★★</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 MovieFlix | Made by You</p>
+</footer>
+
+</body>
+</html>
+
+Key Changes Made:
+ * Linear Gradient: I added linear-gradient(to bottom, rgba(0,0,0,0) 60%, #111) to the background. This creates a "fade to black" effect at the bottom so the banner blends smoothly into your movie list.
+ * Alignment: Changed align-items to flex-end to give it that cinematic look where the title sits in the lower-left corner.
+ * Text Shadow: Added a shadow to the h2 to ensure the title is readable even if the background image is bright.
+ * Height: Increased the height to 80vh (80% of the screen height) for a more immersive feel.
+Would you like me to show you how to add a "Play" and "More Info" button over that banner as well?
